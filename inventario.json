@@ -1,437 +1,632 @@
 [
   {
-    "id": "300000",
-    "titulo": "Seminuevos de $200,000 a $300,000",
-    "anio": 0,
-    "precio": 200000,
-    "km": 35144,
-    "fotos": [],
+    "id": "2023",
+    "titulo": "Chevrolet Onix 2023",
+    "anio": 2023,
+    "precio": 88285,
+    "km": 88285,
+    "fotos": [
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-comparar-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-corazon-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-08-06%2Fcar_replace_bg_1b8d32f4-8338-4828-8029-5cd818c02334.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2Fdsn.com%2Fcar-logos-webp%2Fchevrolet.webp&w=256&q=75",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-menor-al-mercado-18.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/car-list/included-warranty.webp",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-ubicacion-pin-21.svg"
+    ],
     "ficha": {
       "duenos": "Consultar",
       "llaves": "Consultar",
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "2026-11-30"
+    "actualizado": "30/11/2026"
   },
   {
-    "id": "400000",
-    "titulo": "Seminuevos de $300,000 a $400,000",
-    "anio": 0,
-    "precio": 300000,
+    "id": "2023-2",
+    "titulo": "Nissan Sentra 2023",
+    "anio": 2023,
+    "precio": 81899,
+    "km": 81899,
+    "fotos": [
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-comparar-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-corazon-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fimg-processing-1a-prod-processing.s3.amazonaws.com%2F2026-07-18%2Fcar_replace_bg_468b38c6-a991-4fe8-9120-fa65d323396f.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2Fdsn.com%2Fcar-logos-webp%2Fnissan.webp&w=256&q=75",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-menor-al-mercado-18.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/car-list/included-warranty.webp",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-ubicacion-pin-21.svg"
+    ],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "30/11/2026"
+  },
+  {
+    "id": "2024",
+    "titulo": "Honda Civic 2024",
+    "anio": 2024,
+    "precio": 409913,
     "km": 42507,
-    "fotos": [],
+    "fotos": [
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-comparar-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-corazon-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-09-22%2Fcar_replace_bg_9eb8c614-87b6-40b1-8783-10ef6690d549.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2Fdsn.com%2Fcar-logos-webp%2Fhonda.webp&w=256&q=75",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-menor-al-mercado-18.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/car-list/included-warranty.webp",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-ubicacion-pin-21.svg"
+    ],
     "ficha": {
       "duenos": "Consultar",
       "llaves": "Consultar",
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "2026-11-30"
+    "actualizado": "30/11/2026"
   },
   {
-    "id": "500000",
-    "titulo": "Seminuevos de $400,000 a $500,000",
-    "anio": 0,
-    "precio": 400000,
-    "km": 43392,
-    "fotos": [],
+    "id": "2024-4",
+    "titulo": "Nissan Versa 2024",
+    "anio": 2024,
+    "precio": 58735,
+    "km": 58735,
+    "fotos": [
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-comparar-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-corazon-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-09-30%2Fcar_replace_bg_ffb9cd6c-392c-41d2-803e-8d50ce843f87.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2Fdsn.com%2Fcar-logos-webp%2Fnissan.webp&w=256&q=75",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-menor-al-mercado-18.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/car-list/included-warranty.webp",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-ubicacion-pin-21.svg"
+    ],
     "ficha": {
       "duenos": "Consultar",
       "llaves": "Consultar",
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "2026-11-30"
+    "actualizado": "30/11/2026"
   },
   {
-    "id": "800000",
-    "titulo": "Seminuevos de $700,000 a $800,000",
-    "anio": 0,
-    "precio": 700000,
-    "km": 70781,
-    "fotos": [],
+    "id": "2025",
+    "titulo": "Nissan Versa 2025",
+    "anio": 2025,
+    "precio": 271165,
+    "km": 40619,
+    "fotos": [
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-comparar-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-corazon-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-09-09%2Fcar_replace_bg_b7d08131-f6ed-4ff5-b077-d38ce7c7cb91.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2Fdsn.com%2Fcar-logos-webp%2Fnissan.webp&w=256&q=75",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-menor-al-mercado-18.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/car-list/included-warranty.webp",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-ubicacion-pin-21.svg"
+    ],
     "ficha": {
       "duenos": "Consultar",
       "llaves": "Consultar",
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "2026-11-30"
+    "actualizado": "30/11/2026"
   },
   {
-    "id": "1000000",
-    "titulo": "Seminuevos desde $1,000,000",
-    "anio": 0,
-    "precio": 1000000,
-    "km": 77094,
-    "fotos": [],
+    "id": "2024-6",
+    "titulo": "Nissan Urvan Pasajeros 2024",
+    "anio": 2024,
+    "precio": 142218,
+    "km": 142218,
+    "fotos": [
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-comparar-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-corazon-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-media.s3.amazonaws.com%2F2026-11-14%2Fcar_replace_bg_060ab2d6-f60f-4e47-99c8-0167c761fbf8.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2Fdsn.com%2Fcar-logos-webp%2Fnissan.webp&w=256&q=75",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-menor-al-mercado-18.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/car-list/included-warranty.webp",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-ubicacion-pin-21.svg"
+    ],
     "ficha": {
       "duenos": "Consultar",
       "llaves": "Consultar",
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "2026-11-30"
+    "actualizado": "30/11/2026"
   },
   {
-    "id": "5000",
-    "titulo": "Seminuevos con mensualidades desde $3500 a $5000",
-    "anio": 0,
-    "precio": 214170,
-    "km": 73191,
-    "fotos": [],
+    "id": "2024-7",
+    "titulo": "Ford Edge 2024",
+    "anio": 2024,
+    "precio": 589800,
+    "km": 12322,
+    "fotos": [
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-comparar-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-corazon-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-media.s3.amazonaws.com%2F2026-06-29%2Fcar_replace_bg_e2336b58-954a-4ec5-b113-a5c3c67cd8f0.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2Fdsn.com%2Fcar-logos-webp%2Fford.webp&w=256&q=75",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-menor-al-mercado-18.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/car-list/included-warranty.webp",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-ubicacion-pin-21.svg"
+    ],
     "ficha": {
       "duenos": "Consultar",
       "llaves": "Consultar",
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "2026-11-30"
+    "actualizado": "30/11/2026"
   },
   {
-    "id": "8000",
-    "titulo": "Seminuevos con mensualidades desde $6500 a $8000",
-    "anio": 0,
-    "precio": 369482,
-    "km": 56044,
-    "fotos": [],
+    "id": "2023-8",
+    "titulo": "Apartado",
+    "anio": 2023,
+    "precio": 78999,
+    "km": 78999,
+    "fotos": [
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-comparar-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-corazon-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-media.s3.amazonaws.com%2F2026-03-19%2Fcar_replace_bg_282ce90e-2d02-4996-bedc-4f2991575d46.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2Fdsn.com%2Fcar-logos-webp%2Fvolkswagen.webp&w=256&q=75",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-menor-al-mercado-18.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/car-list/included-warranty.webp",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-ubicacion-pin-21.svg"
+    ],
     "ficha": {
       "duenos": "Consultar",
       "llaves": "Consultar",
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "2026-11-30"
+    "actualizado": "30/11/2026"
   },
   {
-    "id": "7-pasajeros",
-    "titulo": "Autos de 7 pasajeros seminuevos",
-    "anio": 0,
-    "precio": 942027,
-    "km": 98482,
-    "fotos": [],
+    "id": "2023-9",
+    "titulo": "Renault Logan 2023",
+    "anio": 2023,
+    "precio": 85132,
+    "km": 85132,
+    "fotos": [
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-comparar-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-corazon-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fimg-processing-1b-prod-processing.s3.amazonaws.com%2F2026-07-18%2Fcar_replace_bg_e5447768-afb4-4a37-927f-7a6d7b7390ba.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2Fdsn.com%2Fcar-logos-webp%2Frenault.webp&w=256&q=75",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-menor-al-mercado-18.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/car-list/included-warranty.webp",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-ubicacion-pin-21.svg"
+    ],
     "ficha": {
       "duenos": "Consultar",
       "llaves": "Consultar",
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "2026-11-30"
+    "actualizado": "30/11/2026"
+  },
+  {
+    "id": "2025-10",
+    "titulo": "Nissan Sentra 2025",
+    "anio": 2025,
+    "precio": 405377,
+    "km": 8002,
+    "fotos": [
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-comparar-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-corazon-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-08-29%2Fcar_replace_bg_48617811-57fc-48d0-b221-3bdc2a382eaf.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2Fdsn.com%2Fcar-logos-webp%2Fnissan.webp&w=256&q=75",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-menor-al-mercado-18.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/car-list/included-warranty.webp",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-ubicacion-pin-21.svg"
+    ],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "30/11/2026"
+  },
+  {
+    "id": "2025-11",
+    "titulo": "Nissan Sentra 2025",
+    "anio": 2025,
+    "precio": 405462,
+    "km": 19548,
+    "fotos": [
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-comparar-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-corazon-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-08-31%2Fcar_replace_bg_551590a2-5b33-48dc-8f73-fce432d2068f.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2Fdsn.com%2Fcar-logos-webp%2Fnissan.webp&w=256&q=75",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-menor-al-mercado-18.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/car-list/included-warranty.webp",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-ubicacion-pin-21.svg"
+    ],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "30/11/2026"
+  },
+  {
+    "id": "2025-12",
+    "titulo": "Nissan Sentra 2025",
+    "anio": 2025,
+    "precio": 405462,
+    "km": 8643,
+    "fotos": [
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-comparar-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-corazon-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-08-31%2Fcar_replace_bg_b225ba47-04bf-4fea-922f-7d38c4b66e41.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2Fdsn.com%2Fcar-logos-webp%2Fnissan.webp&w=256&q=75",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-menor-al-mercado-18.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/car-list/included-warranty.webp",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-ubicacion-pin-21.svg"
+    ],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "30/11/2026"
+  },
+  {
+    "id": "2020",
+    "titulo": "Nissan March 2020",
+    "anio": 2020,
+    "precio": 89177,
+    "km": 89177,
+    "fotos": [
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-comparar-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-corazon-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-09-25%2Fcar_replace_bg_37c04de6-18f2-4d8b-ba23-dd10fcfce8b6.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2Fdsn.com%2Fcar-logos-webp%2Fnissan.webp&w=256&q=75",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-menor-al-mercado-18.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/car-list/included-warranty.webp",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-ubicacion-pin-21.svg"
+    ],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "30/11/2026"
+  },
+  {
+    "id": "2023-14",
+    "titulo": "Honda CR-V 2023",
+    "anio": 2023,
+    "precio": 70673,
+    "km": 70673,
+    "fotos": [
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-comparar-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-corazon-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-09-17%2Fcar_replace_bg_459c7556-8e7e-4062-a1c3-4ff8de29ea92.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2Fdsn.com%2Fcar-logos-webp%2Fhonda.webp&w=256&q=75",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-menor-al-mercado-18.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/car-list/included-warranty.webp",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-ubicacion-pin-21.svg"
+    ],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "30/11/2026"
+  },
+  {
+    "id": "2024-15",
+    "titulo": "Nissan Versa 2024",
+    "anio": 2024,
+    "precio": 73999,
+    "km": 73999,
+    "fotos": [
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-comparar-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-corazon-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-09-09%2Fcar_replace_bg_d688f24a-a514-4211-bee9-f0c5d4c0b9a4.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2Fdsn.com%2Fcar-logos-webp%2Fnissan.webp&w=256&q=75",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-menor-al-mercado-18.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/car-list/included-warranty.webp",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-ubicacion-pin-21.svg"
+    ],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "30/11/2026"
   },
   {
     "id": "2022",
-    "titulo": "Seminuevos modelo 2022",
+    "titulo": "Volvo XC40 2022",
     "anio": 2022,
-    "precio": 570000,
-    "km": 108601,
-    "fotos": [],
-    "ficha": {
-      "duenos": "Consultar",
-      "llaves": "Consultar",
-      "manuales": "Consultar",
-      "tenencias_o_doc": "Consultar"
-    },
-    "actualizado": "2026-11-30"
-  },
-  {
-    "id": "2021",
-    "titulo": "Seminuevos modelo 2021",
-    "anio": 2021,
-    "precio": 409553,
-    "km": 36547,
-    "fotos": [],
-    "ficha": {
-      "duenos": "Consultar",
-      "llaves": "Consultar",
-      "manuales": "Consultar",
-      "tenencias_o_doc": "Consultar"
-    },
-    "actualizado": "2026-11-30"
-  },
-  {
-    "id": "2017",
-    "titulo": "Seminuevos modelo 2017",
-    "anio": 2017,
-    "precio": 243500,
-    "km": 136461,
-    "fotos": [],
-    "ficha": {
-      "duenos": "Consultar",
-      "llaves": "Consultar",
-      "manuales": "Consultar",
-      "tenencias_o_doc": "Consultar"
-    },
-    "actualizado": "2026-11-30"
-  },
-  {
-    "id": "2016",
-    "titulo": "Seminuevos modelo 2016",
-    "anio": 2016,
-    "precio": 304981,
-    "km": 122566,
-    "fotos": [],
-    "ficha": {
-      "duenos": "Consultar",
-      "llaves": "Consultar",
-      "manuales": "Consultar",
-      "tenencias_o_doc": "Consultar"
-    },
-    "actualizado": "2026-11-30"
-  },
-  {
-    "id": "2015",
-    "titulo": "Seminuevos modelo 2015",
-    "anio": 2015,
-    "precio": 265771,
-    "km": 95585,
-    "fotos": [],
-    "ficha": {
-      "duenos": "Consultar",
-      "llaves": "Consultar",
-      "manuales": "Consultar",
-      "tenencias_o_doc": "Consultar"
-    },
-    "actualizado": "2026-11-30"
-  },
-  {
-    "id": "2014",
-    "titulo": "Seminuevos modelo 2014",
-    "anio": 2014,
-    "precio": 159300,
-    "km": 117264,
-    "fotos": [],
-    "ficha": {
-      "duenos": "Consultar",
-      "llaves": "Consultar",
-      "manuales": "Consultar",
-      "tenencias_o_doc": "Consultar"
-    },
-    "actualizado": "2026-11-30"
-  },
-  {
-    "id": "92645",
-    "titulo": "Chevrolet Onix Premier Redline 2023",
-    "anio": 2023,
-    "precio": 4850,
-    "km": 88285,
-    "fotos": [],
-    "ficha": {
-      "duenos": "3 dueños",
-      "llaves": "No",
-      "manuales": "No",
-      "tenencias_o_doc": "Consultar"
-    },
-    "actualizado": "2026-11-30"
-  },
-  {
-    "id": "92386",
-    "titulo": "Nissan Sentra Sense 2023",
-    "anio": 2023,
-    "precio": 5414,
-    "km": 81899,
-    "fotos": [],
-    "ficha": {
-      "duenos": "3 dueños",
-      "llaves": "No",
-      "manuales": "No",
-      "tenencias_o_doc": "Consultar"
-    },
-    "actualizado": "2026-11-30"
-  },
-  {
-    "id": "92443",
-    "titulo": "Honda Civic Sport 2024",
-    "anio": 2024,
-    "precio": 8845,
-    "km": 42507,
-    "fotos": [],
-    "ficha": {
-      "duenos": "2 dueños",
-      "llaves": "No",
-      "manuales": "No",
-      "tenencias_o_doc": "Consultar"
-    },
-    "actualizado": "2026-11-30"
-  },
-  {
-    "id": "93035",
-    "titulo": "Nissan Versa Sense 2024",
-    "anio": 2024,
-    "precio": 5416,
-    "km": 58735,
-    "fotos": [],
-    "ficha": {
-      "duenos": "3 dueños",
-      "llaves": "No",
-      "manuales": "No",
-      "tenencias_o_doc": "Consultar"
-    },
-    "actualizado": "2026-11-30"
-  },
-  {
-    "id": "93352",
-    "titulo": "Nissan Versa Sense 2025",
-    "anio": 2025,
-    "precio": 5851,
-    "km": 40619,
-    "fotos": [],
-    "ficha": {
-      "duenos": "2 dueños",
-      "llaves": "No",
-      "manuales": "No",
-      "tenencias_o_doc": "Consultar"
-    },
-    "actualizado": "2026-11-30"
-  },
-  {
-    "id": "94208",
-    "titulo": "Nissan Urvan Pasajeros Amplia 2024",
-    "anio": 2024,
-    "precio": 12084,
-    "km": 142218,
-    "fotos": [],
-    "ficha": {
-      "duenos": "2 dueños",
-      "llaves": "No",
-      "manuales": "No",
-      "tenencias_o_doc": "Consultar"
-    },
-    "actualizado": "2026-11-30"
-  },
-  {
-    "id": "92157",
-    "titulo": "Ford Edge Titanium 2024",
-    "anio": 2024,
-    "precio": 12727,
-    "km": 12322,
-    "fotos": [],
-    "ficha": {
-      "duenos": "Único dueño",
-      "llaves": "Sí",
-      "manuales": "Sí",
-      "tenencias_o_doc": "Consultar"
-    },
-    "actualizado": "2026-11-30"
-  },
-  {
-    "id": "92390",
-    "titulo": "Renault Logan Intens 2023",
-    "anio": 2023,
-    "precio": 3746,
-    "km": 85132,
-    "fotos": [],
-    "ficha": {
-      "duenos": "3 dueños",
-      "llaves": "No",
-      "manuales": "No",
-      "tenencias_o_doc": "Consultar"
-    },
-    "actualizado": "2026-11-30"
-  },
-  {
-    "id": "93150",
-    "titulo": "Nissan Sentra SR 2025",
-    "anio": 2025,
-    "precio": 8748,
-    "km": 8002,
-    "fotos": [],
-    "ficha": {
-      "duenos": "2 dueños",
-      "llaves": "No",
-      "manuales": "No",
-      "tenencias_o_doc": "Consultar"
-    },
-    "actualizado": "2026-11-30"
-  },
-  {
-    "id": "93149",
-    "titulo": "Nissan Sentra SR 2025",
-    "anio": 2025,
-    "precio": 8749,
-    "km": 19548,
-    "fotos": [],
-    "ficha": {
-      "duenos": "2 dueños",
-      "llaves": "No",
-      "manuales": "No",
-      "tenencias_o_doc": "Consultar"
-    },
-    "actualizado": "2026-11-30"
-  },
-  {
-    "id": "93146",
-    "titulo": "Nissan Sentra SR 2025",
-    "anio": 2025,
-    "precio": 8749,
-    "km": 8643,
-    "fotos": [],
-    "ficha": {
-      "duenos": "2 dueños",
-      "llaves": "No",
-      "manuales": "No",
-      "tenencias_o_doc": "Consultar"
-    },
-    "actualizado": "2026-11-30"
-  },
-  {
-    "id": "93548",
-    "titulo": "Nissan March Sense 2020",
-    "anio": 2020,
-    "precio": 5146,
-    "km": 89177,
-    "fotos": [],
-    "ficha": {
-      "duenos": "2 dueños",
-      "llaves": "No",
-      "manuales": "Sí",
-      "tenencias_o_doc": "Consultar"
-    },
-    "actualizado": "2026-11-30"
-  },
-  {
-    "id": "93340",
-    "titulo": "Honda CR-V Touring 2023",
-    "anio": 2023,
-    "precio": 12093,
-    "km": 70673,
-    "fotos": [],
-    "ficha": {
-      "duenos": "2 dueños",
-      "llaves": "Sí",
-      "manuales": "Sí",
-      "tenencias_o_doc": "Consultar"
-    },
-    "actualizado": "2026-11-30"
-  },
-  {
-    "id": "93348",
-    "titulo": "Nissan Versa Sense 2024",
-    "anio": 2024,
-    "precio": 5531,
-    "km": 73999,
-    "fotos": [],
-    "ficha": {
-      "duenos": "2 dueños",
-      "llaves": "No",
-      "manuales": "No",
-      "tenencias_o_doc": "Consultar"
-    },
-    "actualizado": "2026-11-30"
-  },
-  {
-    "id": "92894",
-    "titulo": "Volvo XC40 Inscription 2022",
-    "anio": 2022,
-    "precio": 9226,
+    "precio": 67311,
     "km": 67311,
-    "fotos": [],
+    "fotos": [
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-comparar-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-corazon-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-08-07%2Fcar_replace_bg_f828baa1-4840-4f76-8cf0-0c3bee5c25dc.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2Fdsn.com%2Fcar-logos-webp%2Fvolvo.webp&w=256&q=75",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-menor-al-mercado-18.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/car-list/included-warranty.webp",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-ubicacion-pin-21.svg"
+    ],
     "ficha": {
-      "duenos": "Único dueño",
-      "llaves": "Sí",
-      "manuales": "Sí",
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "2026-11-30"
+    "actualizado": "30/11/2026"
+  },
+  {
+    "id": "copilco-25",
+    "titulo": "Inicio / Autos",
+    "anio": 2023,
+    "precio": 88285,
+    "km": 88285,
+    "fotos": [
+      "https://www.daltonseminuevos.com.mx/assets/catalogo/filtros/liquidacion.webp",
+      "https://dltstorage02.blob.core.windows.net/dltconstrg01/dsn.com/car-logos-webp/kia.webp",
+      "https://dltstorage02.blob.core.windows.net/dltconstrg01/dsn.com/car-logos-webp/toyota.webp",
+      "https://dltstorage02.blob.core.windows.net/dltconstrg01/dsn.com/car-logos-webp/mg.webp",
+      "https://dltstorage02.blob.core.windows.net/dltconstrg01/dsn.com/car-logos-webp/nissan.webp",
+      "https://dltstorage02.blob.core.windows.net/dltconstrg01/dsn.com/car-logos-webp/byd.webp",
+      "https://dltstorage02.blob.core.windows.net/dltconstrg01/dsn.com/car-logos-webp/honda.webp",
+      "https://dltstorage02.blob.core.windows.net/dltconstrg01/dsn.com/car-logos-webp/chevrolet.webp",
+      "https://dltstorage02.blob.core.windows.net/dltconstrg01/dsn.com/car-logos-webp/chirey.webp",
+      "https://dltstorage02.blob.core.windows.net/dltconstrg01/dsn.com/car-logos-webp/volkswagen.webp",
+      "https://dltstorage02.blob.core.windows.net/dltconstrg01/dsn.com/car-logos-webp/gac.webp",
+      "https://dltstorage02.blob.core.windows.net/dltconstrg01/dsn.com/car-logos-webp/volvo.webp",
+      "https://dltstorage02.blob.core.windows.net/dltconstrg01/dsn.com/car-logos-webp/hyundai.webp",
+      "https://dltstorage02.blob.core.windows.net/dltconstrg01/dsn.com/car-logos-webp/mazda.webp",
+      "https://dltstorage02.blob.core.windows.net/dltconstrg01/dsn.com/car-logos-webp/ford.webp",
+      "https://dltstorage02.blob.core.windows.net/dltconstrg01/dsn.com/car-logos-webp/omoda.webp",
+      "https://dltstorage02.blob.core.windows.net/dltconstrg01/dsn.com/car-logos-webp/suzuki.webp",
+      "https://dltstorage02.blob.core.windows.net/dltconstrg01/dsn.com/car-logos-webp/jeep.webp",
+      "https://dltstorage02.blob.core.windows.net/dltconstrg01/dsn.com/car-logos-webp/renault.webp",
+      "https://dltstorage02.blob.core.windows.net/dltconstrg01/dsn.com/car-logos-webp/jaecoo.webp",
+      "https://dltstorage02.blob.core.windows.net/dltconstrg01/dsn.com/car-logos-webp/mercedes-benz.webp",
+      "https://dltstorage02.blob.core.windows.net/dltconstrg01/dsn.com/car-logos-webp/seat.webp",
+      "https://dltstorage02.blob.core.windows.net/dltconstrg01/dsn.com/car-logos-webp/bmw.webp",
+      "https://dltstorage02.blob.core.windows.net/dltconstrg01/dsn.com/car-logos-webp/gmc.webp",
+      "https://dltstorage02.blob.core.windows.net/dltconstrg01/dsn.com/car-logos-webp/mitsubishi.webp",
+      "https://dltstorage02.blob.core.windows.net/dltconstrg01/dsn.com/car-logos-webp/subaru.webp",
+      "https://dltstorage02.blob.core.windows.net/dltconstrg01/dsn.com/car-logos-webp/audi.webp",
+      "https://dltstorage02.blob.core.windows.net/dltconstrg01/dsn.com/car-logos-webp/fiat.webp",
+      "https://dltstorage02.blob.core.windows.net/dltconstrg01/dsn.com/car-logos-webp/mini.webp",
+      "https://dltstorage02.blob.core.windows.net/dltconstrg01/dsn.com/car-logos-webp/peugeot.webp",
+      "https://dltstorage02.blob.core.windows.net/dltconstrg01/dsn.com/car-logos-webp/acura.webp",
+      "https://dltstorage02.blob.core.windows.net/dltconstrg01/dsn.com/car-logos-webp/dodge.webp",
+      "https://dltstorage02.blob.core.windows.net/dltconstrg01/dsn.com/car-logos-webp/gwm.webp",
+      "https://dltstorage02.blob.core.windows.net/dltconstrg01/dsn.com/car-logos-webp/jac.webp",
+      "https://www.daltonseminuevos.com.mx/assets/catalogo/filtros/tipo-sedan.webp",
+      "https://www.daltonseminuevos.com.mx/assets/catalogo/filtros/tipo-suv.webp",
+      "https://www.daltonseminuevos.com.mx/assets/catalogo/filtros/tipo-pick-up.webp",
+      "https://www.daltonseminuevos.com.mx/assets/catalogo/filtros/tipo-mini-van.webp",
+      "https://www.daltonseminuevos.com.mx/assets/catalogo/filtros/tipo-hatchback.webp",
+      "https://www.daltonseminuevos.com.mx/assets/catalogo/filtros/tipo-camion-ligero.webp",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=%2Fassets%2Fcatalogo%2Fgarantia%2Fdistintivo-3-anos.webp&w=640&q=75",
+      "https://www.daltonseminuevos.com.mx/assets/catalogo/perfilador/icono-circulo.svg",
+      "https://www.daltonseminuevos.com.mx/assets/catalogo/perfilador/icono-boton.svg",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=%2Fassets%2Fimages%2Fcar-list%2Fprofiler%2Fprofiler-cash-new.png&w=256&q=75",
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-comparar-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/comparador/tarjeta-corazon-glifo.svg",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-08-06%2Fcar_replace_bg_1b8d32f4-8338-4828-8029-5cd818c02334.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2Fdsn.com%2Fcar-logos-webp%2Fchevrolet.webp&w=256&q=75",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-menor-al-mercado-18.svg",
+      "https://www.daltonseminuevos.com.mx/assets/icons/car-list/included-warranty.webp",
+      "https://www.daltonseminuevos.com.mx/assets/icons/card/icono-ubicacion-pin-21.svg",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fimg-processing-1a-prod-processing.s3.amazonaws.com%2F2026-07-18%2Fcar_replace_bg_468b38c6-a991-4fe8-9120-fa65d323396f.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2Fdsn.com%2Fcar-logos-webp%2Fnissan.webp&w=256&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-09-22%2Fcar_replace_bg_9eb8c614-87b6-40b1-8783-10ef6690d549.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2Fdsn.com%2Fcar-logos-webp%2Fhonda.webp&w=256&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-09-30%2Fcar_replace_bg_ffb9cd6c-392c-41d2-803e-8d50ce843f87.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-09-09%2Fcar_replace_bg_b7d08131-f6ed-4ff5-b077-d38ce7c7cb91.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-media.s3.amazonaws.com%2F2026-11-14%2Fcar_replace_bg_060ab2d6-f60f-4e47-99c8-0167c761fbf8.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-media.s3.amazonaws.com%2F2026-06-29%2Fcar_replace_bg_e2336b58-954a-4ec5-b113-a5c3c67cd8f0.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2Fdsn.com%2Fcar-logos-webp%2Fford.webp&w=256&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-media.s3.amazonaws.com%2F2026-03-19%2Fcar_replace_bg_282ce90e-2d02-4996-bedc-4f2991575d46.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2Fdsn.com%2Fcar-logos-webp%2Fvolkswagen.webp&w=256&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fimg-processing-1b-prod-processing.s3.amazonaws.com%2F2026-07-18%2Fcar_replace_bg_e5447768-afb4-4a37-927f-7a6d7b7390ba.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2Fdsn.com%2Fcar-logos-webp%2Frenault.webp&w=256&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-08-29%2Fcar_replace_bg_48617811-57fc-48d0-b221-3bdc2a382eaf.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-08-31%2Fcar_replace_bg_551590a2-5b33-48dc-8f73-fce432d2068f.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-08-31%2Fcar_replace_bg_b225ba47-04bf-4fea-922f-7d38c4b66e41.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-09-25%2Fcar_replace_bg_37c04de6-18f2-4d8b-ba23-dd10fcfce8b6.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-09-17%2Fcar_replace_bg_459c7556-8e7e-4062-a1c3-4ff8de29ea92.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-09-09%2Fcar_replace_bg_d688f24a-a514-4211-bee9-f0c5d4c0b9a4.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-08-07%2Fcar_replace_bg_f828baa1-4840-4f76-8cf0-0c3bee5c25dc.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2Fdsn.com%2Fcar-logos-webp%2Fvolvo.webp&w=256&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2FAgencias%2FCDMX%2FDalton%2520Honda%2520Polanco.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/assets/catalogo/sucursales/flecha-arriba-derecha.svg",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2FAgencias%2FCDMX%2FDalton%2520Kia%2520Mariano%2520Escobedo.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2FAgencias%2FCDMX%2FDalton%2520KIA%2520Rio%2520San%2520Joaquin.jpg&w=1920&q=75"
+    ],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "30/11/2026"
+  },
+  {
+    "id": "copilco-26",
+    "titulo": "Chevrolet Onix 2023",
+    "anio": 2023,
+    "precio": 88285,
+    "km": 88285,
+    "fotos": [
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2Fdsn.com%2Fcar-logos-webp%2Fchevrolet.webp&w=256&q=75"
+    ],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "30/11/2026"
+  },
+  {
+    "id": "copilco-27",
+    "titulo": "Nissan Sentra 2023",
+    "anio": 2023,
+    "precio": 81899,
+    "km": 81899,
+    "fotos": [
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2Fdsn.com%2Fcar-logos-webp%2Fnissan.webp&w=256&q=75"
+    ],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "30/11/2026"
+  },
+  {
+    "id": "copilco-29",
+    "titulo": "Nissan Versa 2024",
+    "anio": 2024,
+    "precio": 58735,
+    "km": 58735,
+    "fotos": [
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2Fdsn.com%2Fcar-logos-webp%2Fnissan.webp&w=256&q=75"
+    ],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "30/11/2026"
+  },
+  {
+    "id": "copilco-31",
+    "titulo": "Nissan Urvan Pasajeros 2024",
+    "anio": 2024,
+    "precio": 142218,
+    "km": 142218,
+    "fotos": [
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2Fdsn.com%2Fcar-logos-webp%2Fnissan.webp&w=256&q=75"
+    ],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "30/11/2026"
+  },
+  {
+    "id": "copilco-33",
+    "titulo": "Volkswagen Jetta A7 2023",
+    "anio": 2023,
+    "precio": 78999,
+    "km": 78999,
+    "fotos": [
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2Fdsn.com%2Fcar-logos-webp%2Fvolkswagen.webp&w=256&q=75"
+    ],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "30/11/2026"
+  },
+  {
+    "id": "copilco-34",
+    "titulo": "Renault Logan 2023",
+    "anio": 2023,
+    "precio": 85132,
+    "km": 85132,
+    "fotos": [
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2Fdsn.com%2Fcar-logos-webp%2Frenault.webp&w=256&q=75"
+    ],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "30/11/2026"
+  },
+  {
+    "id": "copilco-38",
+    "titulo": "Nissan March 2020",
+    "anio": 2020,
+    "precio": 89177,
+    "km": 89177,
+    "fotos": [
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2Fdsn.com%2Fcar-logos-webp%2Fnissan.webp&w=256&q=75"
+    ],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "30/11/2026"
+  },
+  {
+    "id": "copilco-39",
+    "titulo": "Honda CR-V 2023",
+    "anio": 2023,
+    "precio": 70673,
+    "km": 70673,
+    "fotos": [
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2Fdsn.com%2Fcar-logos-webp%2Fhonda.webp&w=256&q=75"
+    ],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "30/11/2026"
+  },
+  {
+    "id": "copilco-40",
+    "titulo": "Nissan Versa 2024",
+    "anio": 2024,
+    "precio": 73999,
+    "km": 73999,
+    "fotos": [
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2Fdsn.com%2Fcar-logos-webp%2Fnissan.webp&w=256&q=75"
+    ],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "30/11/2026"
+  },
+  {
+    "id": "copilco-41",
+    "titulo": "Volvo XC40 2022",
+    "anio": 2022,
+    "precio": 67311,
+    "km": 67311,
+    "fotos": [
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fdltstorage02.blob.core.windows.net%2Fdltconstrg01%2Fdsn.com%2Fcar-logos-webp%2Fvolvo.webp&w=256&q=75"
+    ],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "30/11/2026"
   }
 ]
