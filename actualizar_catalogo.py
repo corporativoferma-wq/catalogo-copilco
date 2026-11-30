@@ -12,17 +12,45 @@ def limpiar_texto(texto):
   return re.sub(r"\s+", " ", (texto or "")).strip()
 
 
-def extraer_precio(texto):
+def extraer_km(texto):
   if not texto:
     return 0
-  # Busca montos tipo $350,000 o 350000
-  coincidencias = re.findall(r"\$?\s*([\d,]+(?:\.\d{1,2})?)", texto)
-  for raw in coincidencias:
+  match = re.search(
+      r"([\d,]+)\s*(?:km\b|kms\b|kil[oó]metros?\b)", texto, re.IGNORECASE
+  )
+  if match:
+    limpio = match.group(1).replace(",", "")
+    if limpio.isdigit():
+      return int(limpio)
+  return 0
+
+
+def extraer_precio(texto, km=0):
+  if not texto:
+    return 0
+  # Prioridad 1: montos explícitos con signo de pesos ($)
+  pesos = re.findall(r"\$\s*([\d,]+(?:\.\d{1,2})?)", texto)
+  for raw in pesos:
     limpio = raw.replace(",", "").split(".")[0]
     if limpio.isdigit():
       valor = int(limpio)
-      if 50000 <= valor <= 5000000:
+      if 60000 <= valor <= 5000000 and valor != km:
         return valor
+
+  # Prioridad 2: números seguidos de MXN / pesos que NO tengan "km" pegado
+  sin_km = re.sub(
+      r"[\d,]+\s*(?:km\b|kms\b|kil[oó]metros?\b)", " ", texto, flags=re.IGNORECASE
+  )
+  moneda = re.findall(
+      r"([\d,]+)\s*(?:mxn|pesos|mn)\b", sin_km, flags=re.IGNORECASE
+  )
+  for raw in moneda:
+    limpio = raw.replace(",", "")
+    if limpio.isdigit():
+      valor = int(limpio)
+      if 60000 <= valor <= 5000000 and valor != km:
+        return valor
+
   return 0
 
 
@@ -37,23 +65,37 @@ def extraer_anio(texto):
   return 0
 
 
-def extraer_km(texto):
-  if not texto:
-    return 0
-  match = re.search(r"([\d,]+)\s*(?:km|kms|kil[oó]metros)", texto, re.IGNORECASE)
-  if match:
-    limpio = match.group(1).replace(",", "")
-    if limpio.isdigit():
-      return int(limpio)
-  return 0
+def es_imagen_valida(url):
+  if not url:
+    return False
+  u = url.lower()
+  if u.startswith("data:image/svg") or ".svg" in u:
+    return False
+  bloqueadas = [
+      "logo",
+      "brand",
+      "icon",
+      "sprite",
+      "avatar",
+      "placeholder",
+      "loading",
+      "spinner",
+      "banner",
+      "whatsapp",
+      "facebook",
+      "instagram",
+      "dalton-logo",
+  ]
+  if any(b in u for b in bloqueadas):
+    return False
+  return True
 
 
-def es_vehiculo_valido(titulo, anio, precio, fotos):
+def es_vehiculo_valido(titulo, anio, precio, km, fotos):
   t = (titulo or "").strip().lower()
   if not t or len(t) < 4:
     return False
 
-  # Filtra encabezados o rangos de precio
   patrones_ruido = [
       "seminuevos de ",
       "autos de ",
@@ -71,12 +113,14 @@ def es_vehiculo_valido(titulo, anio, precio, fotos):
   if any(p in t for p in patrones_ruido):
     return False
 
-  # Debe tener fotos reales y año válido
   if not fotos or len(fotos) == 0:
     return False
   if anio == 0:
     return False
   if precio <= 0:
+    return False
+  # Evita que un número idéntico al kilometraje se cuele como precio
+  if km > 0 and precio == km:
     return False
 
   return True
@@ -97,12 +141,11 @@ def obtener_inventario():
     )
     page = context.new_page()
     page.goto(URL_ORIGEN, wait_until="networkidle", timeout=60000)
-    page.wait_for_timeout(4000)
+    page.wait_for_timeout(3000)
 
-    # Desplaza hacia abajo para cargar imágenes y tarjetas diferidas
     for _ in range(8):
       page.evaluate("window.scrollBy(0, document.body.scrollHeight / 6)")
-      page.wait_for_timeout(800)
+      page.wait_for_timeout(700)
 
     candidatos = page.evaluate("""
             () => {
@@ -126,8 +169,13 @@ def obtener_inventario():
                         if (vistos.has(el)) continue;
                         const texto = (el.innerText || '').trim();
                         const imgs = Array.from(el.querySelectorAll('img'))
-                            .map(img => img.getAttribute('src') || img.getAttribute('data-src') || img.getAttribute('data-lazy-src') || '')
-                            .filter(src => src && !src.startsWith('data:image/svg'));
+                            .map(img => {
+                                const w = img.naturalWidth || img.width || 0;
+                                const h = img.naturalHeight || img.height || 0;
+                                const src = img.getAttribute('src') || img.getAttribute('data-src') || img.getAttribute('data-lazy-src') || '';
+                                return { src, w, h };
+                            })
+                            .filter(item => item.src && !item.src.startsWith('data:image/svg') && (item.w === 0 || item.w >= 140) && (item.h === 0 || item.h >= 90));
                         const enlace = el.querySelector('a[href]');
                         const href = enlace ? enlace.getAttribute('href') : '';
 
@@ -135,7 +183,7 @@ def obtener_inventario():
                             vistos.add(el);
                             encontrados.push({
                                 texto: texto,
-                                fotos: imgs,
+                                fotos: imgs.map(i => i.src),
                                 href: href
                             });
                         }
@@ -154,11 +202,14 @@ def obtener_inventario():
     ]
     lineas = [l for l in lineas if l]
 
-    # Busca la línea más probable del título (evitando precios o rangos)
     titulo = ""
     for l in lineas:
       l_low = l.lower()
       if l.startswith("$"):
+        continue
+      if "km" in l_low and not re.search(
+          r"\b(199\d|20[0-2]\d)\b", l_low
+      ):
         continue
       if any(k in l_low for k in ["seminuevos de ", "autos de ", "a $"]):
         continue
@@ -170,16 +221,16 @@ def obtener_inventario():
       titulo = lineas[0]
 
     anio = extraer_anio(texto_completo)
-    precio = extraer_precio(texto_completo)
     km = extraer_km(texto_completo)
+    precio = extraer_precio(texto_completo, km=km)
 
     fotos_limpias = []
     for f in item.get("fotos", []):
       url_f = urljoin(URL_ORIGEN, f.strip())
-      if url_f not in fotos_limpias:
+      if es_imagen_valida(url_f) and url_f not in fotos_limpias:
         fotos_limpias.append(url_f)
 
-    if not es_vehiculo_valido(titulo, anio, precio, fotos_limpias):
+    if not es_vehiculo_valido(titulo, anio, precio, km, fotos_limpias):
       continue
 
     href = item.get("href", "")
