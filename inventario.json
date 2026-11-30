@@ -1,1 +1,437 @@
-[]
+[
+  {
+    "id": "300000",
+    "titulo": "Seminuevos de $200,000 a $300,000",
+    "anio": 0,
+    "precio": 200000,
+    "km": 35144,
+    "fotos": [],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "400000",
+    "titulo": "Seminuevos de $300,000 a $400,000",
+    "anio": 0,
+    "precio": 300000,
+    "km": 42507,
+    "fotos": [],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "500000",
+    "titulo": "Seminuevos de $400,000 a $500,000",
+    "anio": 0,
+    "precio": 400000,
+    "km": 43392,
+    "fotos": [],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "800000",
+    "titulo": "Seminuevos de $700,000 a $800,000",
+    "anio": 0,
+    "precio": 700000,
+    "km": 70781,
+    "fotos": [],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "1000000",
+    "titulo": "Seminuevos desde $1,000,000",
+    "anio": 0,
+    "precio": 1000000,
+    "km": 77094,
+    "fotos": [],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "5000",
+    "titulo": "Seminuevos con mensualidades desde $3500 a $5000",
+    "anio": 0,
+    "precio": 214170,
+    "km": 73191,
+    "fotos": [],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "8000",
+    "titulo": "Seminuevos con mensualidades desde $6500 a $8000",
+    "anio": 0,
+    "precio": 369482,
+    "km": 56044,
+    "fotos": [],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "7-pasajeros",
+    "titulo": "Autos de 7 pasajeros seminuevos",
+    "anio": 0,
+    "precio": 942027,
+    "km": 98482,
+    "fotos": [],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "2022",
+    "titulo": "Seminuevos modelo 2022",
+    "anio": 2022,
+    "precio": 570000,
+    "km": 108601,
+    "fotos": [],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "2021",
+    "titulo": "Seminuevos modelo 2021",
+    "anio": 2021,
+    "precio": 409553,
+    "km": 36547,
+    "fotos": [],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "2017",
+    "titulo": "Seminuevos modelo 2017",
+    "anio": 2017,
+    "precio": 243500,
+    "km": 136461,
+    "fotos": [],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "2016",
+    "titulo": "Seminuevos modelo 2016",
+    "anio": 2016,
+    "precio": 304981,
+    "km": 122566,
+    "fotos": [],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "2015",
+    "titulo": "Seminuevos modelo 2015",
+    "anio": 2015,
+    "precio": 265771,
+    "km": 95585,
+    "fotos": [],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "2014",
+    "titulo": "Seminuevos modelo 2014",
+    "anio": 2014,
+    "precio": 159300,
+    "km": 117264,
+    "fotos": [],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "92645",
+    "titulo": "Chevrolet Onix Premier Redline 2023",
+    "anio": 2023,
+    "precio": 4850,
+    "km": 88285,
+    "fotos": [],
+    "ficha": {
+      "duenos": "3 dueños",
+      "llaves": "No",
+      "manuales": "No",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "92386",
+    "titulo": "Nissan Sentra Sense 2023",
+    "anio": 2023,
+    "precio": 5414,
+    "km": 81899,
+    "fotos": [],
+    "ficha": {
+      "duenos": "3 dueños",
+      "llaves": "No",
+      "manuales": "No",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "92443",
+    "titulo": "Honda Civic Sport 2024",
+    "anio": 2024,
+    "precio": 8845,
+    "km": 42507,
+    "fotos": [],
+    "ficha": {
+      "duenos": "2 dueños",
+      "llaves": "No",
+      "manuales": "No",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "93035",
+    "titulo": "Nissan Versa Sense 2024",
+    "anio": 2024,
+    "precio": 5416,
+    "km": 58735,
+    "fotos": [],
+    "ficha": {
+      "duenos": "3 dueños",
+      "llaves": "No",
+      "manuales": "No",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "93352",
+    "titulo": "Nissan Versa Sense 2025",
+    "anio": 2025,
+    "precio": 5851,
+    "km": 40619,
+    "fotos": [],
+    "ficha": {
+      "duenos": "2 dueños",
+      "llaves": "No",
+      "manuales": "No",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "94208",
+    "titulo": "Nissan Urvan Pasajeros Amplia 2024",
+    "anio": 2024,
+    "precio": 12084,
+    "km": 142218,
+    "fotos": [],
+    "ficha": {
+      "duenos": "2 dueños",
+      "llaves": "No",
+      "manuales": "No",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "92157",
+    "titulo": "Ford Edge Titanium 2024",
+    "anio": 2024,
+    "precio": 12727,
+    "km": 12322,
+    "fotos": [],
+    "ficha": {
+      "duenos": "Único dueño",
+      "llaves": "Sí",
+      "manuales": "Sí",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "92390",
+    "titulo": "Renault Logan Intens 2023",
+    "anio": 2023,
+    "precio": 3746,
+    "km": 85132,
+    "fotos": [],
+    "ficha": {
+      "duenos": "3 dueños",
+      "llaves": "No",
+      "manuales": "No",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "93150",
+    "titulo": "Nissan Sentra SR 2025",
+    "anio": 2025,
+    "precio": 8748,
+    "km": 8002,
+    "fotos": [],
+    "ficha": {
+      "duenos": "2 dueños",
+      "llaves": "No",
+      "manuales": "No",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "93149",
+    "titulo": "Nissan Sentra SR 2025",
+    "anio": 2025,
+    "precio": 8749,
+    "km": 19548,
+    "fotos": [],
+    "ficha": {
+      "duenos": "2 dueños",
+      "llaves": "No",
+      "manuales": "No",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "93146",
+    "titulo": "Nissan Sentra SR 2025",
+    "anio": 2025,
+    "precio": 8749,
+    "km": 8643,
+    "fotos": [],
+    "ficha": {
+      "duenos": "2 dueños",
+      "llaves": "No",
+      "manuales": "No",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "93548",
+    "titulo": "Nissan March Sense 2020",
+    "anio": 2020,
+    "precio": 5146,
+    "km": 89177,
+    "fotos": [],
+    "ficha": {
+      "duenos": "2 dueños",
+      "llaves": "No",
+      "manuales": "Sí",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "93340",
+    "titulo": "Honda CR-V Touring 2023",
+    "anio": 2023,
+    "precio": 12093,
+    "km": 70673,
+    "fotos": [],
+    "ficha": {
+      "duenos": "2 dueños",
+      "llaves": "Sí",
+      "manuales": "Sí",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "93348",
+    "titulo": "Nissan Versa Sense 2024",
+    "anio": 2024,
+    "precio": 5531,
+    "km": 73999,
+    "fotos": [],
+    "ficha": {
+      "duenos": "2 dueños",
+      "llaves": "No",
+      "manuales": "No",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "2026-11-30"
+  },
+  {
+    "id": "92894",
+    "titulo": "Volvo XC40 Inscription 2022",
+    "anio": 2022,
+    "precio": 9226,
+    "km": 67311,
+    "fotos": [],
+    "ficha": {
+      "duenos": "Único dueño",
+      "llaves": "Sí",
+      "manuales": "Sí",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "2026-11-30"
+  }
+]
