@@ -1,185 +1,220 @@
+from datetime import datetime
 import json
 import re
-from datetime import datetime, timezone, timedelta
-from pathlib import Path
+from urllib.parse import urljoin
 from playwright.sync_api import sync_playwright
 
-URL_COPILCO = "https://www.daltonseminuevos.com.mx/cdmx/copilco"
-SALIDA_JSON = Path("inventario.json")
+URL_ORIGEN = "https://www.daltonseminuevos.com.mx/cdmx/copilco"
+ARCHIVO_SALIDA = "inventario.json"
 
-PATRONES_PROHIBIDOS = [
-    r"dalton(\s+seminuevos|\s+corporativo|\s+credit|\s+automotriz|\s+financiera|\s+inmobiliaria)?",
-    r"\bcopilco(\s+universidad)?\b",
-    r"\bamvo\b",
-    r"av\.?\s*universidad\s*2060[^\n]*",
-    r"04360[^\n]*",
-    r"av\.?\s*vallarta[^\n]*",
-    r"\b(guadalajara|san\s+luis\s+potos[ií]|le[oó]n,?\s*gto?)\b",
-    r"seminuevos@dalton\.com\.mx",
-    r"(?:\+?\d{1,3}[\s\-]?)?(?:\(?\d{2,3}\)?[\s\-]?)?\d{3,4}[\s\-]?\d{4}",
-]
 
-def limpiar_texto(texto: str) -> str:
-    if not texto:
-        return ""
-    limpio = texto
-    for patron in PATRONES_PROHIBIDOS:
-        limpio = re.sub(patron, " ", limpio, flags=re.IGNORECASE)
-    return re.sub(r"\s{2,}", " ", limpio).strip(" ·|-/,")
+def limpiar_texto(texto):
+  return re.sub(r"\s+", " ", (texto or "")).strip()
 
-def extraer_datos_extra(cuerpo_texto: str) -> dict:
-    duenos = ""
-    llaves = ""
-    manuales = ""
-    tenencias = ""
 
-    m_duenos = re.search(r"(?:Historial de dueños|Dueños?)\s*[:\-]?\s*([^\n]+)", cuerpo_texto, re.IGNORECASE)
-    if m_duenos:
-        duenos = limpiar_texto(m_duenos.group(1))
+def extraer_precio(texto):
+  if not texto:
+    return 0
+  # Busca montos tipo $350,000 o 350000
+  coincidencias = re.findall(r"\$?\s*([\d,]+(?:\.\d{1,2})?)", texto)
+  for raw in coincidencias:
+    limpio = raw.replace(",", "").split(".")[0]
+    if limpio.isdigit():
+      valor = int(limpio)
+      if 50000 <= valor <= 5000000:
+        return valor
+  return 0
 
-    m_llaves = re.search(r"(?:Duplicado de llaves|Llaves?)\s*[:\-]?\s*(Sí|Si|No[^\n]*)", cuerpo_texto, re.IGNORECASE)
-    if m_llaves:
-        llaves = limpiar_texto(m_llaves.group(1))
 
-    m_manuales = re.search(r"Manuales?\s*[:\-]?\s*(Sí|Si|No[^\n]*)", cuerpo_texto, re.IGNORECASE)
-    if m_manuales:
-        manuales = limpiar_texto(m_manuales.group(1))
+def extraer_anio(texto):
+  if not texto:
+    return 0
+  coincidencias = re.findall(r"\b(199\d|20[0-2]\d)\b", texto)
+  for a in coincidencias:
+    anio = int(a)
+    if 1995 <= anio <= 2027:
+      return anio
+  return 0
 
-    m_tenencia = re.search(r"(?:Tenencias?|Pagos al corriente|Factura)\s*[:\-]?\s*([^\n]+)", cuerpo_texto, re.IGNORECASE)
-    if m_tenencia:
-        tenencias = limpiar_texto(m_tenencia.group(1))
 
-    return {
-        "duenos": duenos or "Consultar",
-        "llaves": llaves or "Consultar",
-        "manuales": manuales or "Consultar",
-        "tenencias_o_doc": tenencias or "Consultar",
-    }
+def extraer_km(texto):
+  if not texto:
+    return 0
+  match = re.search(r"([\d,]+)\s*(?:km|kms|kil[oó]metros)", texto, re.IGNORECASE)
+  if match:
+    limpio = match.group(1).replace(",", "")
+    if limpio.isdigit():
+      return int(limpio)
+  return 0
 
-def recolectar_fotos_ext_int(page) -> list[str]:
-    urls_fotos = []
-    for selector in ["text=Ver todas las fotos", "[class*='gallery'] img", "img[alt*='Foto']"]:
-        try:
-            el = page.locator(selector).first
-            if el.count() > 0:
-                el.click(timeout=1500)
-                page.wait_for_timeout(400)
-                break
-        except Exception:
-            pass
 
-    for pestana in ["Exterior", "Interior"]:
-        try:
-            btn = page.get_by_role("button", name=re.compile(pestana, re.IGNORECASE)).first
-            if btn.count() > 0:
-                btn.click(timeout=1500)
-                page.wait_for_timeout(400)
-        except Exception:
-            pass
+def es_vehiculo_valido(titulo, anio, precio, fotos):
+  t = (titulo or "").strip().lower()
+  if not t or len(t) < 4:
+    return False
 
-        imgs = page.locator("img").all()
-        for img in imgs:
-            src = (img.get_attribute("src") or img.get_attribute("data-src") or "").strip()
-            alt = (img.get_attribute("alt") or "").lower()
-            ctx = (src + " " + alt).lower()
-            if not src.startswith("http"):
-                continue
-            if any(x in ctx for x in ["detalle", "360", "logo", "icon", "avatar", "banner", "badge"]):
-                continue
-            if src not in urls_fotos:
-                urls_fotos.append(src)
+  # Filtra encabezados o rangos de precio
+  patrones_ruido = [
+      "seminuevos de ",
+      "autos de ",
+      "vehículos de ",
+      "vehiculos de ",
+      "rango de precio",
+      "desde $",
+      "hasta $",
+      " a $",
+      "ver todos",
+      "cotizar",
+      "crédito",
+      "credito",
+  ]
+  if any(p in t for p in patrones_ruido):
+    return False
 
-    return urls_fotos 
-def ejecutar():
-    inventario_anterior = {}
-    if SALIDA_JSON.exists():
-        try:
-            prev = json.loads(SALIDA_JSON.read_text(encoding="utf-8"))
-            for item in prev:
-                if item.get("id"):
-                    inventario_anterior[item["id"]] = item
-        except Exception:
-            pass
+  # Debe tener fotos reales y año válido
+  if not fotos or len(fotos) == 0:
+    return False
+  if anio == 0:
+    return False
+  if precio <= 0:
+    return False
 
-    resultados = []
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
-        page = browser.new_page(viewport={"width": 1280, "height": 900})
-        page.goto(URL_COPILCO, wait_until="networkidle", timeout=60000)
-        page.wait_for_timeout(2500)
+  return True
 
-        enlaces_raw = page.eval_on_selector_all(
-            "a[href*='/autos/']",
-            """els => els.map(a => {
-                const card = a.closest('article, [class*="card"], [class*="item"], li, div') || a.parentElement;
-                const cardText = (card ? card.innerText : a.innerText || '');
-                return {
-                    href: a.href,
-                    cardText: cardText
-                };
-            })"""
+
+def obtener_inventario():
+  fecha_hoy = datetime.now().strftime("%d/%m/%Y")
+  vehiculos = []
+  ids_vistos = set()
+
+  with sync_playwright() as p:
+    browser = p.chromium.launch(headless=True)
+    context = browser.new_context(
+        user_agent=(
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+            "(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
         )
+    )
+    page = context.new_page()
+    page.goto(URL_ORIGEN, wait_until="networkidle", timeout=60000)
+    page.wait_for_timeout(4000)
 
-        unidades_objetivo = {}
-        for item in enlaces_raw:
-            href = (item.get("href") or "").split("?")[0]
-            texto_tarjeta = item.get("cardText") or ""
-            if "/autos/" not in href:
-                continue
-            if re.search(r"\bapartado\b", texto_tarjeta, re.IGNORECASE):
-                continue
-            m_id = re.search(r"-(\d+)$", href)
-            uid = m_id.group(1) if m_id else href.rstrip("/").split("/")[-1]
-            if uid not in unidades_objetivo:
-                unidades_objetivo[uid] = href
+    # Desplaza hacia abajo para cargar imágenes y tarjetas diferidas
+    for _ in range(8):
+      page.evaluate("window.scrollBy(0, document.body.scrollHeight / 6)")
+      page.wait_for_timeout(800)
 
-        for uid, url_auto in unidades_objetivo.items():
-            try:
-                page.goto(url_auto, wait_until="networkidle", timeout=45000)
-                page.wait_for_timeout(1200)
-                cuerpo = page.inner_text("body")
+    candidatos = page.evaluate("""
+            () => {
+                const selectores = [
+                    'article',
+                    '.card',
+                    '.vehicle-card',
+                    '.car-card',
+                    '.product-card',
+                    '[class*="vehicle"]',
+                    '[class*="seminuevo"]',
+                    '[class*="auto"]',
+                    '[class*="card"]'
+                ];
+                const encontrados = [];
+                const vistos = new Set();
 
-                if re.search(r"\bapartado\b", cuerpo, re.IGNORECASE):
-                    continue
+                for (const sel of selectores) {
+                    const nodos = document.querySelectorAll(sel);
+                    for (const el of nodos) {
+                        if (vistos.has(el)) continue;
+                        const texto = (el.innerText || '').trim();
+                        const imgs = Array.from(el.querySelectorAll('img'))
+                            .map(img => img.getAttribute('src') || img.getAttribute('data-src') || img.getAttribute('data-lazy-src') || '')
+                            .filter(src => src && !src.startsWith('data:image/svg'));
+                        const enlace = el.querySelector('a[href]');
+                        const href = enlace ? enlace.getAttribute('href') : '';
 
-                titulo = limpiar_texto(page.locator("h1").first.inner_text() if page.locator("h1").count() else uid)
-                m_precio = re.search(r"\$\s*([\d,]{5,})", cuerpo)
-                precio = int(m_precio.group(1).replace(",", "")) if m_precio else 0
+                        if (texto.length > 15 && imgs.length > 0) {
+                            vistos.add(el);
+                            encontrados.push({
+                                texto: texto,
+                                fotos: imgs,
+                                href: href
+                            });
+                        }
+                    }
+                }
+                return encontrados;
+            }
+        """)
 
-                m_km = re.search(r"([\d,]+)\s*km", cuerpo, re.IGNORECASE)
-                km = int(m_km.group(1).replace(",", "")) if m_km else 0
+    browser.close()
 
-                m_anio = re.search(r"\b(201\d|202\d)\b", titulo)
-                anio = int(m_anio.group(1)) if m_anio else 0
+  for idx, item in enumerate(candidatos, start=1):
+    texto_completo = limpiar_texto(item.get("texto", ""))
+    lineas = [
+        limpiar_texto(l) for l in (item.get("texto", "") or "").splitlines()
+    ]
+    lineas = [l for l in lineas if l]
 
-                previo = inventario_anterior.get(uid)
-                if previo and previo.get("precio") == precio and previo.get("km") == km and previo.get("fotos"):
-                    previo["titulo"] = limpiar_texto(titulo or previo.get("titulo", ""))
-                    previo["ficha"] = extraer_datos_extra(cuerpo)
-                    previo["actualizado"] = datetime.now(timezone(timedelta(hours=-6))).strftime("%Y-%m-%d")
-                    resultados.append(previo)
-                    continue
+    # Busca la línea más probable del título (evitando precios o rangos)
+    titulo = ""
+    for l in lineas:
+      l_low = l.lower()
+      if l.startswith("$"):
+        continue
+      if any(k in l_low for k in ["seminuevos de ", "autos de ", "a $"]):
+        continue
+      if len(l) >= 5:
+        titulo = l
+        break
 
-                fotos = recolectar_fotos_ext_int(page)
-                extras = extraer_datos_extra(cuerpo)
+    if not titulo and lineas:
+      titulo = lineas[0]
 
-                resultados.append({
-                    "id": uid,
-                    "titulo": titulo,
-                    "anio": anio,
-                    "precio": precio,
-                    "km": km,
-                    "fotos": fotos,
-                    "ficha": extras,
-                    "actualizado": datetime.now(timezone(timedelta(hours=-6))).strftime("%Y-%m-%d"),
-                })
-            except Exception as err:
-                print(f"Error en unidad {uid}: {err}")
+    anio = extraer_anio(texto_completo)
+    precio = extraer_precio(texto_completo)
+    km = extraer_km(texto_completo)
 
-        browser.close()
+    fotos_limpias = []
+    for f in item.get("fotos", []):
+      url_f = urljoin(URL_ORIGEN, f.strip())
+      if url_f not in fotos_limpias:
+        fotos_limpias.append(url_f)
 
-    SALIDA_JSON.write_text(json.dumps(resultados, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Unidades disponibles guardadas en Copilco: {len(resultados)}")
+    if not es_vehiculo_valido(titulo, anio, precio, fotos_limpias):
+      continue
+
+    href = item.get("href", "")
+    id_match = re.search(r"(\d{4,})", href)
+    vehiculo_id = id_match.group(1) if id_match else f"copilco-{idx}"
+
+    if vehiculo_id in ids_vistos:
+      vehiculo_id = f"{vehiculo_id}-{idx}"
+    ids_vistos.add(vehiculo_id)
+
+    vehiculos.append({
+        "id": str(vehiculo_id),
+        "titulo": titulo,
+        "anio": anio,
+        "precio": precio,
+        "km": km,
+        "fotos": fotos_limpias,
+        "ficha": {
+            "duenos": "Consultar",
+            "llaves": "Consultar",
+            "manuales": "Consultar",
+            "tenencias_o_doc": "Consultar",
+        },
+        "actualizado": fecha_hoy,
+    })
+
+  return vehiculos
+
+
+def main():
+  datos = obtener_inventario()
+  with open(ARCHIVO_SALIDA, "w", encoding="utf-8") as f:
+    json.dump(datos, f, ensure_ascii=False, indent=2)
+  print(f"Inventario guardado con {len(datos)} unidades reales.")
+
 
 if __name__ == "__main__":
-    ejecutar()
+  main()
