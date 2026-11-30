@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo de Autos</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f8; color: #1f2937; }
+    header { background: #111827; color: #fff; padding: 16px 20px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center; }
+    .btn { display: inline-block; padding: 8px 12px; border-radius: 6px; text-decoration: none; font-size: 14px; cursor: pointer; border: none; }
+    .btn-wa { background: #16a34a; color: #fff; font-weight: bold; }
+    .btn-sec { background: #e5e7eb; color: #111827; }
+    .container { max-width: 1180px; margin: 20px auto; padding: 0 16px; }
+    .barra { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; align-items: center; }
+    select, input { padding: 8px 10px; border-radius: 6px; border: 1px solid #cbd5e1; background: #fff; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 16px; }
+    .card { background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,.06); display: flex; flex-direction: column; }
+    .card img { width: 100%; height: 185px; object-fit: cover; background: #e5e7eb; }
+    .card-body { padding: 14px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+    .precio { font-size: 19px; font-weight: bold; color: #0f172a; }
+    .meta { font-size: 13px; color: #4b5563; }
+    .ficha { font-size: 12px; background: #f8fafc; padding: 8px; border-radius: 6px; border: 1px solid #e2e8f0; }
+    .acciones { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 8px; }
+    .banner-unidad { background: #ecfdf5; border: 1px solid #86efac; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <strong>Catálogo Disponible</strong>
+      <div id="fecha-act" style="font-size:12px; opacity:.8;">Cargando...</div>
+    </div>
+    <a class="btn btn-wa" href="https://wa.me/5215559894132?text=Hola%2C%20me%20interesa%20informaci%C3%B3n%20del%20cat%C3%A1logo%20de%20autos." target="_blank">WhatsApp 55 59 89 41 32</a>
+  </header>
+
+  <div class="container">
+    <div id="aviso-auto" class="banner-unidad" style="display:none;">
+      <span>Estás viendo el enlace directo de una unidad individual.</span>
+      <button class="btn btn-sec" onclick="limpiarEnlaceAuto()">Ver todo el catálogo</button>
+    </div>
+
+    <div class="barra">
+      <input id="buscar" type="text" placeholder="Buscar marca, modelo o año..." oninput="render()" />
+      <select id="filtro-anio" onchange="render()">
+        <option value="">Todos los años</option>
+      </select>
+      <select id="orden" onchange="render()">
+        <option value="def">Orden del catálogo</option>
+        <option value="precio-asc">Menor precio</option>
+        <option value="precio-desc">Mayor precio</option>
+        <option value="km-asc">Menor kilometraje</option>
+      </select>
+    </div>
+
+    <div id="lista" class="grid"></div>
+  </div>
+
+  <script>
+    const WA_NUM = "5215559894132";
+    let autos = [];
+
+    function getAutoParam() {
+      const params = new URLSearchParams(window.location.search);
+      const qAuto = params.get("auto");
+      if (qAuto) return qAuto;
+      if (window.location.hash.startsWith("#auto-")) {
+        return window.location.hash.replace("#auto-", "");
+      }
+      return "";
+    }
+
+    function enlaceIndividual(id) {
+      const base = window.location.origin + window.location.pathname;
+      return `${base}?auto=${encodeURIComponent(id)}`;
+    }
+
+    function limpiarEnlaceAuto() {
+      history.replaceState(null, "", window.location.pathname);
+      render();
+    }
+
+    function copiarEnlace(id) {
+      const link = enlaceIndividual(id);
+      navigator.clipboard.writeText(link).then(() => {
+        alert("Enlace directo del auto copiado:\n" + link);
+      });
+    }
+
+    function fmtMoney(n) {
+      return n ? "$" + Number(n).toLocaleString("es-MX") + " MXN" : "Consultar precio";
+    }
+
+    function render() {
+      const autoFoco = getAutoParam();
+      const aviso = document.getElementById("aviso-auto");
+      aviso.style.display = autoFoco ? "flex" : "none";
+
+      const texto = document.getElementById("buscar").value.toLowerCase().trim();
+      const anio = document.getElementById("filtro-anio").value;
+      const orden = document.getElementById("orden").value;
+
+      let filtrados = autos.filter(a => {
+        if (autoFoco) return String(a.id) === String(autoFoco);
+        const matchTexto = !texto || (a.titulo || "").toLowerCase().includes(texto);
+        const matchAnio = !anio || String(a.anio) === String(anio);
+        return matchTexto && matchAnio;
+      });
+
+      if (orden === "precio-asc") filtrados.sort((a,b) => (a.precio||9e9) - (b.precio||9e9));
+      if (orden === "precio-desc") filtrados.sort((a,b) => (b.precio||0) - (a.precio||0));
+      if (orden === "km-asc") filtrados.sort((a,b) => (a.km||9e9) - (b.km||9e9));
+
+      const cont = document.getElementById("lista");
+      if (!filtrados.length) {
+        cont.innerHTML = "<p>No hay unidades disponibles con ese filtro.</p>";
+        return;
+      }
+
+      cont.innerHTML = filtrados.map(a => {
+        const foto = (a.fotos && a.fotos[0]) || "";
+        const totalFotos = (a.fotos && a.fotos.length) || 0;
+        const linkAuto = enlaceIndividual(a.id);
+        const msg = encodeURIComponent(`Hola, me interesa el ${a.titulo} (${fmtMoney(a.precio)}). Enlace: ${linkAuto}`);
+        const f = a.ficha || {};
+        return `
+          <article class="card" id="auto-${a.id}">
+            ${foto ? `<img src="${foto}" alt="${a.titulo}" loading="lazy" />` : `<div style="height:185px;background:#e5e7eb;display:flex;align-items:center;justify-content:center;">Sin foto</div>`}
+            <div class="card-body">
+              <div class="meta">ID: ${a.id} · ${totalFotos} fotos (Ext/Int)</div>
+              <strong>${a.titulo}</strong>
+              <div class="precio">${fmtMoney(a.precio)}</div>
+              <div class="meta">${a.km ? Number(a.km).toLocaleString("es-MX") + " km" : "Km por confirmar"}</div>
+              <div class="ficha">
+                Dueños: <b>${f.duenos || "Consultar"}</b> · Llaves: <b>${f.llaves || "Consultar"}</b><br/>
+                Manuales: <b>${f.manuales || "Consultar"}</b> · Docs/Tenencia: <b>${f.tenencias_o_doc || "Consultar"}</b>
+              </div>
+              <div class="acciones">
+                <a class="btn btn-wa" href="https://wa.me/${WA_NUM}?text=${msg}" target="_blank">WhatsApp</a>
+                <button class="btn btn-sec" onclick="copiarEnlace('${a.id}')">Copiar enlace auto</button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    async function init() {
+      const [invRes, partRes] = await Promise.all([
+        fetch("inventario.json?v=" + Date.now()),
+        fetch("particulares.json?v=" + Date.now()).catch(() => ({ ok: false }))
+      ]);
+      const inv = invRes.ok ? await invRes.json() : [];
+      const part = partRes.ok ? await partRes.json() : [];
+      autos = [...part, ...inv];
+
+      const anios = [...new Set(autos.map(a => a.anio).filter(Boolean))].sort((a,b) => b - a);
+      const selAnio = document.getElementById("filtro-anio");
+      anios.forEach(y => {
+        const opt = document.createElement("option");
+        opt.value = y;
+        opt.textContent = y;
+        selAnio.appendChild(opt);
+      });
+
+      const fecha = (inv[0] && inv[0].actualizado) || "Pendiente de primera corrida";
+      document.getElementById("fecha-act").textContent = "Actualización Copilco: " + fecha;
+      render();
+    }
+
+    init();
+  </script>
+</body>
+</html>
