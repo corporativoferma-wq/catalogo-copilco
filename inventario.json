@@ -14,7 +14,7 @@
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "27/12/2026"
+    "actualizado": "28/12/2026"
   },
   {
     "id": "2024-2",
@@ -31,7 +31,7 @@
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "27/12/2026"
+    "actualizado": "28/12/2026"
   },
   {
     "id": "2024-3",
@@ -48,7 +48,7 @@
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "27/12/2026"
+    "actualizado": "28/12/2026"
   },
   {
     "id": "2025",
@@ -65,7 +65,7 @@
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "27/12/2026"
+    "actualizado": "28/12/2026"
   },
   {
     "id": "2023",
@@ -82,7 +82,7 @@
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "27/12/2026"
+    "actualizado": "28/12/2026"
   },
   {
     "id": "2023-6",
@@ -99,7 +99,7 @@
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "27/12/2026"
+    "actualizado": "28/12/2026"
   },
   {
     "id": "2025-7",
@@ -116,7 +116,7 @@
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "27/12/2026"
+    "actualizado": "28/12/2026"
   },
   {
     "id": "2025-8",
@@ -133,7 +133,7 @@
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "27/12/2026"
+    "actualizado": "28/12/2026"
   },
   {
     "id": "2023-9",
@@ -150,7 +150,7 @@
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "27/12/2026"
+    "actualizado": "28/12/2026"
   },
   {
     "id": "2025-10",
@@ -167,7 +167,7 @@
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "27/12/2026"
+    "actualizado": "28/12/2026"
   },
   {
     "id": "2025-11",
@@ -184,7 +184,7 @@
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "27/12/2026"
+    "actualizado": "28/12/2026"
   },
   {
     "id": "2024-12",
@@ -201,7 +201,7 @@
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "27/12/2026"
+    "actualizado": "28/12/2026"
   },
   {
     "id": "2024-13",
@@ -218,7 +218,7 @@
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "27/12/2026"
+    "actualizado": "28/12/2026"
   },
   {
     "id": "2021",
@@ -235,10 +235,27 @@
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "27/12/2026"
+    "actualizado": "28/12/2026"
   },
   {
-    "id": "2024-15",
+    "id": "2026",
+    "titulo": "MG3 2026",
+    "anio": 2026,
+    "precio": 229912,
+    "km": 7298,
+    "fotos": [
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-media.s3.amazonaws.com%2F2026-02-13%2Fcar_replace_bg_caa7779d-6867-4343-a2ff-014883cd16d5.jpg&w=1920&q=75"
+    ],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "28/12/2026"
+  },
+  {
+    "id": "2024-16",
     "titulo": "Toyota Yaris 2024",
     "anio": 2024,
     "precio": 299970,
@@ -252,24 +269,7 @@
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "27/12/2026"
-  },
-  {
-    "id": "2022",
-    "titulo": "Toyota Prius 2022",
-    "anio": 2022,
-    "precio": 350232,
-    "km": 96019,
-    "fotos": [
-      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-10-06%2Fcar_replace_bg_eb91b13c-b1f0-41dd-9e2e-fab29bcaa8a9.jpg&w=1920&q=75"
-    ],
-    "ficha": {
-      "duenos": "Consultar",
-      "llaves": "Consultar",
-      "manuales": "Consultar",
-      "tenencias_o_doc": "Consultar"
-    },
-    "actualizado": "27/12/2026"
+    "actualizado": "28/12/2026"
   },
   {
     "id": "copilco-19",
@@ -292,8 +292,8 @@
       "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-10-07%2Fcar_replace_bg_86822242-f62e-4c45-9b1c-2771d896d0ae.jpg&w=1920&q=75",
       "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-media.s3.amazonaws.com%2F2026-02-13%2Fcar_replace_bg_201a3fd6-58c7-45b3-aa9c-a9eda09bf332.jpg&w=1920&q=75",
       "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-10-07%2Fcar_replace_bg_25df634f-3196-47f5-8519-f5075ddecd52.jpg&w=1920&q=75",
-      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-10-06%2Fcar_replace_bg_fa91636e-7b9c-4002-a267-6bfe4b188520.jpg&w=1920&q=75",
-      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-10-06%2Fcar_replace_bg_eb91b13c-b1f0-41dd-9e2e-fab29bcaa8a9.jpg&w=1920&q=75"
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-media.s3.amazonaws.com%2F2026-02-13%2Fcar_replace_bg_caa7779d-6867-4343-a2ff-014883cd16d5.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-10-06%2Fcar_replace_bg_fa91636e-7b9c-4002-a267-6bfe4b188520.jpg&w=1920&q=75"
     ],
     "ficha": {
       "duenos": "Consultar",
@@ -301,6 +301,6 @@
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "27/12/2026"
+    "actualizado": "28/12/2026"
   }
 ]
