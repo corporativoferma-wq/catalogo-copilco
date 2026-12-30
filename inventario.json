@@ -14,7 +14,7 @@
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "29/12/2026"
+    "actualizado": "30/12/2026"
   },
   {
     "id": "2024",
@@ -31,16 +31,16 @@
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "29/12/2026"
+    "actualizado": "30/12/2026"
   },
   {
-    "id": "2024-3",
-    "titulo": "Nissan Versa 2024",
-    "anio": 2024,
-    "precio": 242176,
-    "km": 73999,
+    "id": "2026",
+    "titulo": "MG3 2026",
+    "anio": 2026,
+    "precio": 217332,
+    "km": 7298,
     "fotos": [
-      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-09-09%2Fcar_replace_bg_d688f24a-a514-4211-bee9-f0c5d4c0b9a4.jpg&w=1920&q=75"
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-media.s3.amazonaws.com%2F2026-02-13%2Fcar_replace_bg_caa7779d-6867-4343-a2ff-014883cd16d5.jpg&w=1920&q=75"
     ],
     "ficha": {
       "duenos": "Consultar",
@@ -48,7 +48,7 @@
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "29/12/2026"
+    "actualizado": "30/12/2026"
   },
   {
     "id": "2024-4",
@@ -65,7 +65,7 @@
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "29/12/2026"
+    "actualizado": "30/12/2026"
   },
   {
     "id": "2024-5",
@@ -82,7 +82,7 @@
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "29/12/2026"
+    "actualizado": "30/12/2026"
   },
   {
     "id": "2023",
@@ -99,7 +99,7 @@
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "29/12/2026"
+    "actualizado": "30/12/2026"
   },
   {
     "id": "2025-7",
@@ -116,27 +116,10 @@
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "29/12/2026"
+    "actualizado": "30/12/2026"
   },
   {
-    "id": "2026",
-    "titulo": "MG3 2026",
-    "anio": 2026,
-    "precio": 219622,
-    "km": 7298,
-    "fotos": [
-      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-media.s3.amazonaws.com%2F2026-02-13%2Fcar_replace_bg_caa7779d-6867-4343-a2ff-014883cd16d5.jpg&w=1920&q=75"
-    ],
-    "ficha": {
-      "duenos": "Consultar",
-      "llaves": "Consultar",
-      "manuales": "Consultar",
-      "tenencias_o_doc": "Consultar"
-    },
-    "actualizado": "29/12/2026"
-  },
-  {
-    "id": "2023-9",
+    "id": "2023-8",
     "titulo": "Honda CR-V 2023",
     "anio": 2023,
     "precio": 536878,
@@ -150,10 +133,10 @@
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "29/12/2026"
+    "actualizado": "30/12/2026"
   },
   {
-    "id": "2023-10",
+    "id": "2023-9",
     "titulo": "Nissan Sentra 2023",
     "anio": 2023,
     "precio": 243153,
@@ -167,10 +150,10 @@
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "29/12/2026"
+    "actualizado": "30/12/2026"
   },
   {
-    "id": "2025-11",
+    "id": "2025-10",
     "titulo": "Nissan March 2025",
     "anio": 2025,
     "precio": 218867,
@@ -184,10 +167,10 @@
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "29/12/2026"
+    "actualizado": "30/12/2026"
   },
   {
-    "id": "2025-12",
+    "id": "2025-11",
     "titulo": "Nissan Sentra 2025",
     "anio": 2025,
     "precio": 379538,
@@ -201,10 +184,10 @@
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "29/12/2026"
+    "actualizado": "30/12/2026"
   },
   {
-    "id": "2023-13",
+    "id": "2023-12",
     "titulo": "Chevrolet Tracker 2023",
     "anio": 2023,
     "precio": 250246,
@@ -218,10 +201,10 @@
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "29/12/2026"
+    "actualizado": "30/12/2026"
   },
   {
-    "id": "2025-14",
+    "id": "2025-13",
     "titulo": "Nissan Sentra 2025",
     "anio": 2025,
     "precio": 371700,
@@ -235,10 +218,10 @@
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "29/12/2026"
+    "actualizado": "30/12/2026"
   },
   {
-    "id": "2025-15",
+    "id": "2025-14",
     "titulo": "Nissan Sentra 2025",
     "anio": 2025,
     "precio": 379621,
@@ -252,10 +235,10 @@
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "29/12/2026"
+    "actualizado": "30/12/2026"
   },
   {
-    "id": "2024-16",
+    "id": "2024-15",
     "titulo": "Omoda C5 2024",
     "anio": 2024,
     "precio": 332155,
@@ -269,7 +252,24 @@
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "29/12/2026"
+    "actualizado": "30/12/2026"
+  },
+  {
+    "id": "2025-16",
+    "titulo": "Nissan Versa 2025",
+    "anio": 2025,
+    "precio": 266456,
+    "km": 40619,
+    "fotos": [
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-09-09%2Fcar_replace_bg_b7d08131-f6ed-4ff5-b077-d38ce7c7cb91.jpg&w=1920&q=75"
+    ],
+    "ficha": {
+      "duenos": "Consultar",
+      "llaves": "Consultar",
+      "manuales": "Consultar",
+      "tenencias_o_doc": "Consultar"
+    },
+    "actualizado": "30/12/2026"
   },
   {
     "id": "copilco-19",
@@ -280,12 +280,11 @@
     "fotos": [
       "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-10-19%2Fcar_replace_bg_aaca72a1-ca44-44e5-a7d9-e070d629d61c.jpg&w=1920&q=75",
       "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-09-30%2Fcar_replace_bg_ffb9cd6c-392c-41d2-803e-8d50ce843f87.jpg&w=1920&q=75",
-      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-09-09%2Fcar_replace_bg_d688f24a-a514-4211-bee9-f0c5d4c0b9a4.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-media.s3.amazonaws.com%2F2026-02-13%2Fcar_replace_bg_caa7779d-6867-4343-a2ff-014883cd16d5.jpg&w=1920&q=75",
       "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-09-22%2Fcar_replace_bg_9eb8c614-87b6-40b1-8783-10ef6690d549.jpg&w=1920&q=75",
       "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-media.s3.amazonaws.com%2F2026-06-29%2Fcar_replace_bg_e2336b58-954a-4ec5-b113-a5c3c67cd8f0.jpg&w=1920&q=75",
       "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-media.s3.amazonaws.com%2F2026-03-19%2Fcar_replace_bg_282ce90e-2d02-4996-bedc-4f2991575d46.jpg&w=1920&q=75",
       "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-08-11%2Fcar_replace_bg_a4b433d8-e8d2-4ddf-ac44-362dca9bf695.jpg&w=1920&q=75",
-      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-media.s3.amazonaws.com%2F2026-02-13%2Fcar_replace_bg_caa7779d-6867-4343-a2ff-014883cd16d5.jpg&w=1920&q=75",
       "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-09-17%2Fcar_replace_bg_459c7556-8e7e-4062-a1c3-4ff8de29ea92.jpg&w=1920&q=75",
       "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-08-31%2Fcar_replace_bg_8adae191-34f6-4465-8c99-cc836930c0d8.jpg&w=1920&q=75",
       "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-media.s3.amazonaws.com%2F2026-12-02%2Fcar_replace_bg_c6fbafc7-b411-45e7-802c-2303b029da5d.jpg&w=1920&q=75",
@@ -293,7 +292,8 @@
       "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-08-29%2Fcar_replace_bg_a8fda7fe-a6ef-4965-a77e-b49db3e9fb2d.jpg&w=1920&q=75",
       "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-08-31%2Fcar_replace_bg_551590a2-5b33-48dc-8f73-fce432d2068f.jpg&w=1920&q=75",
       "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-08-31%2Fcar_replace_bg_b225ba47-04bf-4fea-922f-7d38c4b66e41.jpg&w=1920&q=75",
-      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-media.s3.amazonaws.com%2F2026-02-13%2Fcar_replace_bg_201a3fd6-58c7-45b3-aa9c-a9eda09bf332.jpg&w=1920&q=75"
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-media.s3.amazonaws.com%2F2026-02-13%2Fcar_replace_bg_201a3fd6-58c7-45b3-aa9c-a9eda09bf332.jpg&w=1920&q=75",
+      "https://www.daltonseminuevos.com.mx/_next/image?url=https%3A%2F%2Fspyne-studioai-images-prod-processing.s3.amazonaws.com%2F2026-09-09%2Fcar_replace_bg_b7d08131-f6ed-4ff5-b077-d38ce7c7cb91.jpg&w=1920&q=75"
     ],
     "ficha": {
       "duenos": "Consultar",
@@ -301,6 +301,6 @@
       "manuales": "Consultar",
       "tenencias_o_doc": "Consultar"
     },
-    "actualizado": "29/12/2026"
+    "actualizado": "30/12/2026"
   }
 ]
